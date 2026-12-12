@@ -1,0 +1,315 @@
+color_code;french_name;category
+#F8F8E7;blanc cassé;blanc
+#F8FEFE;blanc lunaire;blanc
+#FDFDFD;blanc marmoréen;blanc
+#FDFDFE;blanc lavabo;blanc
+#FEFDF0;blanc d'Espagne;blanc
+#FEFEFC;blanc-soudant;blanc
+#FEFEFE;blanc de céruse;blanc
+#FEFEFE;blanc d'argent;blanc
+#FEFEFE;blanc;blanc
+#FEFEFF;blanc de Chine;blanc
+#001F98;bleu Klein;bleu
+#006FA4;bleu de Berlin;bleu
+#00CCCB;bleu des mers du sud;bleu
+#01C8CF;bleu lagon;bleu
+#03224C;bleu marine;bleu
+#067790;bleu paon;bleu
+#0E8594;bleu canard;bleu
+#0F056B;bleu nuit;bleu
+#1375ED;bleu France;bleu
+#1532A3;bleu Majorelle;bleu
+#22427C;bleu cobalt;bleu
+#2A5293;bleu de Chine;bleu
+#2C75FF;bleu électrique;bleu
+#34819C;bleu Chardin;bleu
+#3A8EBA;bleu acier;bleu
+#3C8ED8;bleu céleste;bleu
+#3D71BD;bleu de chauffe;bleu
+#4684B1;bleu égyptien;bleu
+#4B8DC9;bleu céruléen;bleu
+#538FA4;bleu Nattier;bleu
+#557D96;bleu baltique;bleu
+#5585E3;bleu;bleu
+#5F70DF;bleu jacinthe;bleu
+#5F7DA2;bleu guède;bleu
+#639BF5;bleu myosotis;bleu
+#686F8C;bleu ardoise;bleu
+#68ACF6;bleu charrette;bleu
+#68ACF6;bleu charron;bleu
+#77B5FE;bleu ciel;bleu
+#7EA3EE;bleu barbeau;bleu
+#7EA3EE;bleuet;bleu
+#80D0D0;bleu givré;bleu
+#85A0C4;bleu horizon;bleu
+#9EADC0;bleu de fer;bleu
+#BBD2E1;bleu fumée;bleu
+#DFF2FF;bleu dragée;bleu
+#606060;gris;gris
+#685E43;gris de maure;vert
+#9EA0A3;gris fer;gris
+#AAAAAA;grisaille;gris
+#AFAFAF;gris acier;gris
+#B29EC5;gris lavandé;gris
+#BBBBBB;grisailleux;gris
+#CCCCCC;gris fumée;gris
+#CECECE;gris perle;gris
+#D2CAEC;gris de lin;gris
+#EDFF0C;jaune de chrome;jaune
+#F4CF84;jaune nankin;jaune
+#F6D475;jaune pamplemousse;jaune
+#F6EF07;jaune colza;jaune
+#F8FB05;jaune de cadmium;jaune
+#FBDE56;jaune auréolin;jaune
+#FFCD0A;jaune d'or;jaune
+#FFD611;jaune d'oeuf;jaune
+#FFDE75;jaune maïs;jaune
+#FFE436;jaune impérial;jaune
+#FFFF21;jaune;jaune
+#6C2917;marron;marron
+#957056;marron glacé;marron
+#000000;noir animal;noir
+#000000;noir de carbone;noir
+#000000;noir d'encre;noir
+#000000;noir d'ivoire;noir
+#000000;noir de fumée;noir
+#000000;noir;noir
+#000000;noir (pelage);noir
+#120D16;noir d'aniline;noir
+#FD7F00;orange;orange
+#F0CED7;rose dragée;rose
+#F672B7;rose nanane;rose
+#F75AAA;rose bonbon;rose
+#7E3824;rouge campêche;rouge
+#8B2E1E;rouge brique;rouge
+#A20207;rouge impérial;rouge
+#A91101;rouge d'Andrinople;rouge
+#B82010;rouge cardinal;rouge
+#BD4A4F;rouge indien;rouge
+#BD4A4F;rouge anglais;rouge
+#CE3105;rouge braise;rouge
+#D73609;rouge écrevisse;rouge
+#D90115;rouge d'alizarine;rouge
+#E97131;rouge bisque;rouge
+#ED0000;rouge d'aniline;rouge
+#F00000;rouge acrylique;rouge
+#FD1002;rouge de cadmium;rouge
+#FE1B00;rouge feu;rouge
+#FF4400;rouge flamme;rouge
+#00561B;vert empire;vert
+#00561B;vert impérial;vert
+#093A32;vert forêt;vert
+#096A09;vert bouteille;vert
+#0AAD08;vert gazon;vert
+#164E3D;vert myrte;vert
+#167547;vert malachite;vert
+#18391E;vert anglais;vert
+#187068;vert paon;vert
+#389844;vert menthe;vert
+#3A9D23;vert herbe;vert
+#3D6C51;vert mélèze;vert
+#426839;vert de chrome;vert
+#535C4E;vert allemand;vert
+#596643;vert militaire;vert
+#679F5A;vert mousse;vert
+#67BD36;vert perroquet;vert
+#6E7044;vert kaki;vert
+#82C46C;vert amande;vert
+#83A697;vert céladon;vert
+#91D7B4;vert opaline;vert
+#9BB398;vert lichen;vert
+#B0F2B6;vert d'eau;vert
+#B6C314;vert chartreuse;vert
+#C1C55F;vert anis;vert
+#D2E863;citron vert;vert
+#D2F863;vert lime;vert
+#000000;jais;noir
+#000000;charbon;noir
+#000000;goudron;noir
+#000005;corbeau;noir
+#00FFFF;cyan;bleu
+#030303;fuligineux;noir
+#0D5CFE;flamme de soufre;bleu
+#0F8DDB;azur;bleu
+#0F8DDB;cérulé;bleu
+#0F9DE8;céruléen;bleu
+#100800;moreau;noir
+#10BE6A;émeraude;vert
+#110104;cassis;noir
+#163E1D;épinard;vert
+#170C08;ébène;noir
+#1E7FCB;azur (héraldique);bleu
+#201511;bitume;marron
+#24061C;aubergine;marron
+#2B009A;outremer;bleu
+#303030;anthracite;gris
+#330B05;cachou;marron
+#351E0B;bistre;marron
+#3944A6;lapis;bleu
+#3F2204;brou de noix;marron
+#3F66CD;indigo;bleu
+#3FA947;menthe à l'eau;vert
+#456313;avocat;vert
+#462E01;café;marron
+#4B2013;brun Bismarck;marron
+#535C4E;feldgrau;gris
+#565354;canon de fusil;gris
+#56739A;pastel;bleu
+#585EB0;gorge de pigeon;bleu
+#5A5E6B;ardoise;gris
+#5B3C11;blet;marron
+#5B3C11;brun;marron
+#5D3922;brun (cheveux);marron
+#5F351D;chocolat;marron
+#5F5755;bis (héraldique);gris
+#614B3A;cacao;marron
+#649B88;glauque;vert
+#665D55;musc;gris
+#6A455D;colombin;rose
+#6B0D0D;bourgogne;rouge
+#6D071A;bordeaux;rouge
+#6E0B14;grenat;rouge
+#6E308F;améthyste;bleu
+#73872C;olive;vert
+#766F64;bis;gris
+#79F8F8;aigue-marine;bleu
+#7A2C1D;foie;marron
+#7D5B48;boueux;marron
+#7DC8A8;jade;vert
+#7E5835;cannelle;marron
+#7F6B52;bureau;marron
+#7FDD4C;absinthe;vert
+#874F04;café au lait;marron
+#88421D;acajou;marron
+#884400;pain brûlé;marron
+#8A65A7;violet d'évêque;rose
+#8B6C42;basané;marron
+#8B6C42;châtain;marron
+#8C5132;havane;marron
+#91283B;amarante;rouge
+#932238;lie de vin;rouge
+#954B22;cuivre;marron
+#955628;noisette;marron
+#960018;cramoisi;rouge
+#960018;carmin;rouge
+#97512F;chaudron;marron
+#97591A;mordoré;marron
+#987358;châtaigne;marron
+#99723B;bronze;marron
+#9D3E0C;auburn;marron
+#9D89E2;lavande;bleu
+#9E6734;lavallière;marron
+#A02502;cognac;rouge
+#A42424;fraise écrasée;rouge
+#A4A4A4;fer (héraldique);gris
+#A76726;alezan;marron
+#A76726;aquilain;marron
+#A76726;bai;marron
+#A9EAFE;azurin;bleu
+#AA7355;chocolat au lait;marron
+#AAAAAA;murin;gris
+#AD4F09;fauve;orange
+#AFA78B;beigeasse;gris
+#B07DB8;héliotrope;rose
+#B17D5F;bronzé (carnation);marron
+#B2AD9E;mastic;gris
+#B666D2;lilas;rose
+#BB0B0B;cerise;rouge
+#BBB5AC;grège;gris
+#BD7D3E;feuille morte;marron
+#BEB195;chanvre;marron
+#C19472;hâlé;marron
+#C2C2BD;argent;gris
+#C38340;caramel;marron
+#C38463;baillet;marron
+#C72C48;framboise;rouge
+#C85F6A;rubis balais;rose
+#CDCD0C;merde d'oie;jaune
+#CDCD0D;caca d'oie;jaune
+#CFA0E9;parme;rose
+#CFB077;isabelle;marron
+#D0C07A;chamois;jaune
+#D1BC8D;blond;marron
+#D2BA6C;bronze florentin;jaune
+#D31D1E;groseille;rouge
+#D473D4;mauve;rose
+#D4B07D;papier bulle;marron
+#D5B37D;kaki;marron
+#D9AE2F;moutarde;jaune
+#DB4E4B;incarnat;rouge
+#DBA354;de miel;marron
+#DBB440;blé mûr;jaune
+#DBCEAF;beige;marron
+#DC3233;fraise;rouge
+#DCD9D9;cendré;gris
+#DCDCDC;cendreux;gris
+#DF6D14;citrouille;orange
+#E21313;gueules;rouge
+#E2A702;ambre;jaune
+#E30B01;écarlate;rouge
+#E5C849;banane;jaune
+#E67E30;abricot;orange
+#E73E01;corail;orange
+#E73E01;corallin;orange
+#E79E59;melon;orange
+#E7F00D;canari;jaune
+#E91104;coquelicot;rouge
+#E9383F;grenadine;rouge
+#E9B20D;doré;jaune
+#E9D482;beurre frais;jaune
+#ED0FED;magenta;rose
+#EDEDED;étain;gris
+#EE1010;garance;rouge
+#EFC54C;ocre;jaune
+#EFEFEF;argile;gris
+#F00301;cinabre;rouge
+#F00301;cinabrin;rouge
+#F0E8D8;ficelle;blanc
+#F2124D;fuchsia;rose
+#F2FFFF;opalin;bleu
+#F4661B;carotte;orange
+#F5868C;incarnadin;rose
+#F6DC12;bouton d'or;jaune
+#F6E667;flave;jaune
+#F6E667;flavescent;jaune
+#F6F924;citrin;jaune
+#F6F924;citron;jaune
+#F7E308;miel;jaune
+#F8BEA4;chair;rose
+#F8CF15;or;jaune
+#F8D650;blé;jaune
+#FAA401;orangé (héraldique);orange
+#FBB925;hyacinthe;jaune
+#FBF2B7;champagne;jaune
+#FBF44B;jonquille;jaune
+#FBF8DC;écru;jaune
+#FBFFFF;de craie;blanc
+#FBFFFF;crayeux;blanc
+#FC5606;coq de roche;orange
+#FC775D;nacarat;orange
+#FCFBFA;de lait;blanc
+#FD9715;mandarine;orange
+#FDBFB7;pêche;rose
+#FDEEE0;coquille d'oeuf;blanc
+#FDFDFB;nacré;blanc
+#FDFDFD;albugineux;blanc
+#FEC3AC;carnation;rose
+#FEE7F0;cuisse de nymphe;rose
+#FEEC88;paille;jaune
+#FEF84C;mimosa;jaune
+#FEF9E2;crème;blanc
+#FEFEF5;éburné;blanc
+#FEFEF5;éburnéen;blanc
+#FEFEF5;éburnin;blanc
+#FEFEF5;ivoire;blanc
+#FEFEFE;albâtre;blanc
+#FEFEFE;céruséen;blanc
+#FEFEFE;chenu;blanc
+#FEFEFE;de neige;blanc
+#FF5536;capucine;orange
+#FFCB60;aurore;jaune
+#FFF866;fleur de soufre;jaune
+#FFF866;soufre;jaune
+#FFF9C7;cireux;jaune
+#FFFFF7;diaphane;blanc
+#FFFFFD;de lis;blanc
