@@ -9,11 +9,9 @@ permalink: /posts/
   <ul class="post-list">
     {% for post in site.posts %}
     <a class="post-meta" href="{{ post.url | prepend: site.baseurl }}">
-       <li>
-       <h3>{{ post.title }}</h3>
-       {{ post.date | date: "%b %-d, %Y" }} </li>
+       <li>[{{ post.date | date: "%b %-d, %Y" }}] {{ post.title }}</li>
     </a>
-     
+
 
     {% endfor %}
   </ul>

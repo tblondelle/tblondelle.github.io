@@ -2,42 +2,138 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>tblondelle@home</title>
-    <description>Personal website to store some projects that I needed and that I have done. 
+    <description>Personal website to store some projects that I needed and that I have done.
 </description>
     <link>http://localhost:4000/</link>
     <atom:link href="http://localhost:4000/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sun, 25 Oct 2026 20:30:31 +0900</pubDate>
-    <lastBuildDate>Sun, 25 Oct 2026 20:30:31 +0900</lastBuildDate>
-    <generator>Jekyll v4.4.1</generator>
+    <pubDate>Sun, 13 Dec 2026 20:16:26 +0900</pubDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:16:26 +0900</lastBuildDate>
+    <generator>Jekyll v3.10.0</generator>
     
       <item>
-        <title>Example 2</title>
-        <description>&lt;p&gt;&lt;strong&gt;Première section : De l’usage logique de l’entendement en général&lt;/strong&gt;&lt;/p&gt;
+        <title>Chromo Viz</title>
+        <description>&lt;p&gt;So that chromosomes can be displayed in a block format&lt;/p&gt;
 
-&lt;p&gt;&lt;em&gt;Kant&lt;/em&gt;&lt;/p&gt;
-
-&lt;p&gt;L’entendement a été défini plus haut d’une manière purement négative : une faculté de connaître non sensible. Or nous ne pouvons avoir aucune intuition en dehors de la sensibilité. L’entendement n’est donc pas une faculté d’intuition. Mais, l’intuition mise à part, il n’y a pas d’autre moyen de connaître que les concepts. La connaissance de tout entendement, du moins de l’entendement humain, est donc une connaissance par concepts, une connaissance non intuitive, mais discursive. Toutes les intuitions, en tant que sensibles, reposent sur des affections, mais les concepts supposent des fonctions. J’entends par fonction l’unité de l’acte qui consiste à réunir diverses représentations sous une représentation commune. Les concepts reposent donc sur la spontanéité de la pensée, de même que les intuitions sensibles sur la réceptivité des impressions. L’entendement ne peut faire de ces concepts d’autre usage que de juger par leur moyen. Or comme, excepté l’intuition, aucune représentation ne se rapporte immédiatement à l’objet, un concept n’est jamais immédiatement rapporté à un objet, mais à quelque autre représentation de cet objet (qu’elle soit une intuition, ou déjà même un concept). Le jugement est donc la connaissance médiate d’un objet, par conséquent la représentation d’une représentation de cet objet. Dans tout jugement, il y a un concept qui en embrasse plusieurs, et qui, parmi eux, comprend aussi une représentation donnée, laquelle enfin se rapporte immédiatement à l’objet. Ainsi, dans ce jugement : &lt;em&gt;tous les corps sont divisibles&lt;/em&gt;, le concept du divisible se rapporte à divers autres concepts ; mais, entre autres, il se rapporte particulièrement à celui de corps, lequel, à son tour, se rapporte à certains phénomènes qui se présentent à nous. Ainsi ces objets sont médiatement représentés par le concept de la divisibilité. Tous les jugements sont donc des fonctions qui consistent à ramener nos représentations à l’unité, en substituant à une représentation immédiate une représentation plus élevée qui comprend la première avec beaucoup d’autres et qui sert à la connaissance de l’objet, et, en réunissant ainsi beaucoup de connaissances possibles sous une seule. Comme nous pouvons ramener tous les actes de l’entendement à des jugements, l’&lt;em&gt;entendement&lt;/em&gt; en général peut être représenté comme une &lt;em&gt;faculté de juger&lt;/em&gt;. En effet, d’après ce qui a été dit précédemment, l’entendement est une faculté de penser. Or penser, c’est connaître au moyen de concepts, et les concepts, comme prédicats de jugements possibles, se rapportent à quelque représentation d’un objet encore indéterminé. Ainsi le concept du corps signifie quelque chose, par exemple, un métal, qui peut être connu au moyen de ce concept. Il n’est donc un concept qu’à la condition de contenir d’autres représentations au moyen desquelles il peut se rapporter à des objets. Il est donc le prédicat d’un jugement possible, de celui-ci, par exemple : tout métal est un corps. On trouvera donc toutes les fonctions de l’entendement, si l’on parvient à déterminer d’une manière complète les fonctions de l’unité dans les jugements. Or la section suivante va montrer que cela est très exécutable.&lt;/p&gt;
-
+&lt;p&gt;&lt;a href=&quot;/chromo_viz&quot; class=&quot;btn btn-block&quot;&gt;Go&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Fri, 06 Oct 2017 00:00:00 +0900</pubDate>
-        <link>http://localhost:4000/2017/10/06/example2.html</link>
-        <guid isPermaLink="true">http://localhost:4000/2017/10/06/example2.html</guid>
+        <pubDate>Sun, 01 Nov 2026 00:02:02 +0900</pubDate>
+        <link>http://localhost:4000/application/2026/11/01/chromoviz.html</link>
+        <guid isPermaLink="true">http://localhost:4000/application/2026/11/01/chromoviz.html</guid>
+        
+        
+        <category>application</category>
+        
+      </item>
+    
+      <item>
+        <title>Data Viz</title>
+        <description>&lt;p&gt;Just fun for me&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://tblondelle.github.io/MosDataviz/time_series&quot;&gt;Article about time series&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;/MosDataviz&quot; class=&quot;btn btn-block&quot;&gt;Go&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Thu, 01 Nov 2018 00:00:00 +0900</pubDate>
+        <link>http://localhost:4000/application/2018/11/01/dataviz.html</link>
+        <guid isPermaLink="true">http://localhost:4000/application/2018/11/01/dataviz.html</guid>
+        
+        
+        <category>application</category>
+        
+      </item>
+    
+      <item>
+        <title>SpeedCooking</title>
+        <description>&lt;p&gt;&lt;a href=&quot;https://tblondelle.github.io/DataVisualisationProject/&quot;&gt;SpeedCooking&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Wed, 07 Mar 2018 00:00:00 +0900</pubDate>
+        <link>http://localhost:4000/application/2018/03/07/speedcooking.html</link>
+        <guid isPermaLink="true">http://localhost:4000/application/2018/03/07/speedcooking.html</guid>
+        
+        
+        <category>application</category>
+        
+      </item>
+    
+      <item>
+        <title>Projet Adjuvants</title>
+        <description>&lt;p&gt;&lt;a href=&quot;/projects/adjuvants&quot; class=&quot;btn btn-block&quot;&gt;Adjuvants&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Thu, 09 Nov 2017 00:00:00 +0900</pubDate>
+        <link>http://localhost:4000/2017/11/09/adjuvants.html</link>
+        <guid isPermaLink="true">http://localhost:4000/2017/11/09/adjuvants.html</guid>
         
         
       </item>
     
       <item>
-        <title>Example 1</title>
-        <description>&lt;p&gt;&lt;strong&gt;Des concepts purs de l’entendement ou des catégories.&lt;/strong&gt;&lt;/p&gt;
+        <title>Color names</title>
+        <description>&lt;p&gt;Hopefully an exhaustive list of color names (in French).&lt;/p&gt;
 
-&lt;p&gt;&lt;em&gt;Kant&lt;/em&gt;&lt;/p&gt;
-
-&lt;p&gt;La logique générale, comme il a été déjà dit plusieurs fois, fait abstraction de tout contenu de la connaissance et elle attend que des représentations lui viennent d’ailleurs, d’où que ce soit, pour les convertir d’abord en concepts, ce qu’elle fait au moyen de l’analyse.&lt;/p&gt;
-
+&lt;p&gt;&lt;a href=&quot;/experiments/colornames&quot; class=&quot;btn btn-block&quot;&gt;READ COLORS!&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sat, 16 Sep 2017 00:00:00 +0900</pubDate>
-        <link>http://localhost:4000/2017/09/16/making-true-robot.html</link>
-        <guid isPermaLink="true">http://localhost:4000/2017/09/16/making-true-robot.html</guid>
+        <pubDate>Fri, 06 Oct 2017 00:00:00 +0900</pubDate>
+        <link>http://localhost:4000/2017/10/06/colors-copy.html</link>
+        <guid isPermaLink="true">http://localhost:4000/2017/10/06/colors-copy.html</guid>
+        
+        
+      </item>
+    
+      <item>
+        <title>Chess</title>
+        <description>&lt;p&gt;&lt;a href=&quot;/experiments/chess&quot;&gt;&lt;img class=&quot;thumbnail&quot; src=&quot;/images/expe3.png&quot; alt=&quot;Screenshot of a chess app.&quot; width=&quot;200px&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;It is harder than you would think to find a simple chess game online, without ads and countless scripts. I then wrote mine with the great help of  &lt;a href=&quot;http://chessboardjs.com&quot;&gt;chessboardjs&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;The &quot;autosave&quot; is activated. Further modifications are to be added but the point here is just being able to play...&lt;/p&gt;
+
+&lt;p&gt;(17/10/09) I have added a Redo option as well as the possiblity to save and upload the whole game.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;/experiments/chess&quot; class=&quot;btn btn-block&quot;&gt;PLAY CHESS!&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Thu, 05 Oct 2017 00:00:00 +0900</pubDate>
+        <link>http://localhost:4000/2017/10/05/chess.html</link>
+        <guid isPermaLink="true">http://localhost:4000/2017/10/05/chess.html</guid>
+        
+        
+      </item>
+    
+      <item>
+        <title>Notepad online</title>
+        <description>&lt;p&gt;&lt;a href=&quot;/experiments/notepad-online&quot;&gt;&lt;img class=&quot;thumbnail&quot; src=&quot;/images/expe2.png&quot; alt=&quot;Screenshot of a text editor.&quot; width=&quot;200px&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Pretending this is actually Notepad++ Online is a bit pretentious for now on. But it could still be useful.&lt;/p&gt;
+
+&lt;p&gt;I am not the first one inventing the concept: &lt;a href=&quot;http://www.rapidtables.com/tools/notepad.htm&quot;&gt;rapidtables.com&lt;/a&gt; provides a similar tool with more options, as well as &lt;a href=&quot;http://www.mytextarea.com/&quot;&gt;mytextarea.com&lt;/a&gt;. &lt;/p&gt;
+
+&lt;p&gt;I have added the &quot;automatically saved&quot; option.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;/experiments/notepad-online&quot; class=&quot;btn btn-block&quot;&gt;GO WRITE!&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Sun, 24 Sep 2017 00:00:00 +0900</pubDate>
+        <link>http://localhost:4000/2017/09/24/notepad-online.html</link>
+        <guid isPermaLink="true">http://localhost:4000/2017/09/24/notepad-online.html</guid>
+        
+        
+      </item>
+    
+      <item>
+        <title>Local Auth</title>
+        <description>&lt;p&gt;&lt;a href=&quot;/experiments/authentification&quot;&gt;&lt;img class=&quot;thumbnail&quot; src=&quot;/images/expe1.png&quot; alt=&quot;Screenshot of an authentification process.&quot; width=&quot;200px&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;I recently implemented an authentification page for a GitHub Pages website. The tricky part is that you normally need a server to send you the message once the username and password have been accepted. GitHub Pages only offers a static website, thus preventing any dynamic response of private data. &lt;/p&gt;
+
+&lt;p&gt; To go around the problem, I crypted my secret data into a JavaScript file as a series of integers. You can actually see the whole process for the decryption but you miss the private key, which can be recovered with my username and password. The cryptographic algorithm I used (&quot;AES-CBC&quot;, 128 bits) is rather weak but I can increase the key size rather easily.&lt;/p&gt;
+
+&lt;p&gt;The technology I used is the Web Crypto API, which crypts your data directly in JavaScript. &lt;a href=&quot;https://www.youtube.com/watch?v=rUi1j1NhGow&quot;&gt;This video&lt;/a&gt; was useful indeed.&lt;/p&gt;
+
+&lt;p&gt; Try decrypting my implementation and drop me an email if you crack it!&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;/experiments/authentification&quot; class=&quot;btn btn-block&quot;&gt;GO AUTHENTIFICATE&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Sat, 23 Sep 2017 00:00:00 +0900</pubDate>
+        <link>http://localhost:4000/2017/09/23/local-auth.html</link>
+        <guid isPermaLink="true">http://localhost:4000/2017/09/23/local-auth.html</guid>
         
         
       </item>

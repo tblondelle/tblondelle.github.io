@@ -1,0 +1,11 @@
+---
+layout: post
+title:  "Data Viz"
+categories: application
+---
+
+<p>Just fun for me</p>
+
+[Article about time series](https://tblondelle.github.io/MosDataviz/time_series)
+
+<a href="/MosDataviz" class="btn btn-block">Go</a>
