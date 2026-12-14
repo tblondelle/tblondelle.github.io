@@ -6,4 +6,5 @@ _site/
 # Environnement Python local
 .venv/
 
-/vendor/bundle
+# Dépendances Ruby
+/vendor/bundle/

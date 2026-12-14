@@ -1,11 +1,14 @@
 html {
     overflow-y: scroll;
+    background-color: light-dark(#fff, #2d2d2d);
 }
 
 body {
     margin: 0;
     font-family: 'Lora', serif;
     font-size: 18px;
+    background-color: light-dark(#fff, #2d2d2d);
+    color: light-dark(black, white);
 }
 
 main {
@@ -52,21 +55,21 @@ h1 {
 }
 .post-list a{
     text-decoration: none;
-    color: black;
+    color: light-dark(black, white);
 }
 
 .post-list li {
     padding: 20px;
-    background-color: white;
+    background-color: light-dark(#fff, #2d2d2d);
     margin: 1px;
 }
 
 .post-list li:hover {
-    background-color: #F2F2F2;
+    background-color: light-dark(#F2F2F2, #2d2d2d);
 }
 
 .post-list li:active {
-    background-color: #e4e4e4
+    background-color: light-dark(#e4e4e4, #2d2d2d);
 }
 
 /**
@@ -79,7 +82,7 @@ h1 {
     background: -o-linear-gradient(right, #A23E48, #FF8C42); /* For Opera 11.1 to 12.0 */
     background: -moz-linear-gradient(right, #A23E48, #FF8C42); /* For Firefox 3.6 to 15 */
     background: linear-gradient(to right, #A23E48, #FF8C42);
-    color: white;
+    color: light-dark(black, white);
     padding: 15px 0;
     width: 100%;
     font-size: 125%;
@@ -91,7 +94,7 @@ h1 {
 .top-header-link {
     padding: 10px 20px 10px 20px;
     list-style-type: none;
-    color: white;
+    color: light-dark(black, white);
 }
 
 .top-header-link:hover {
@@ -105,7 +108,7 @@ h1 {
 
 
 code .black {
-    color: black;
+    color: light-dark(white,black);
 }
 
 
@@ -130,8 +133,8 @@ code .black {
 .bouton {
   display: inline-block;
   padding: 10px 16px;
-  background: white;
-  color: black;
+  background-color: light-dark(white, #c5c4c4);
+  color: light-dark(black, white);
   text-decoration: none;
   border-radius: 6px;
   margin: 2px;
