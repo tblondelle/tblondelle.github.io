@@ -13,9 +13,13 @@ layout: default
     {{ content }}
   </div>
 
-  <div class="center logo_site">- <img
-    src="/images/symbole.svg"
-    alt="Logo"
-    width="50px" /> -</div>
+  <div class="center logo_site">- <picture>
+      <!-- Light mode image -->
+      <source srcset="/images/symbole.svg" media="(prefers-color-scheme: light)" />
+      <!-- Dark mode image -->
+      <source srcset="/images/symbole_light.svg" media="(prefers-color-scheme: dark)" />
+      <!-- Fallback (if prefers-color-scheme isn't supported) -->
+      <img src="/images/symbole_light.svg" width="50px" alt="Description of image" />
+    </picture> -</div>
 
 </article>
