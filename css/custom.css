@@ -30,9 +30,11 @@ h1 {
     h1 {
         font-size: 25px;
     }
+
     .left-ornament {
         display: none;
     }
+
     .right-ornament {
         display: none;
     }
@@ -46,6 +48,7 @@ h1 {
         transform: scale(1, -1);
         margin-right: 5px;
     }
+
     .right-ornament {
         display: inline-block;
         font-weight: normal;
@@ -53,7 +56,8 @@ h1 {
         margin-left: 5px;
     }
 }
-.post-list a{
+
+.post-list a {
     text-decoration: none;
     color: light-dark(black, white);
 }
@@ -78,9 +82,12 @@ h1 {
 .top-header {
 
     background-color: #A23E48;
-    background: -webkit-linear-gradient(right, #A23E48, #FF8C42); /* For Safari 5.1 to 6.0 */
-    background: -o-linear-gradient(right, #A23E48, #FF8C42); /* For Opera 11.1 to 12.0 */
-    background: -moz-linear-gradient(right, #A23E48, #FF8C42); /* For Firefox 3.6 to 15 */
+    background: -webkit-linear-gradient(right, #A23E48, #FF8C42);
+    /* For Safari 5.1 to 6.0 */
+    background: -o-linear-gradient(right, #A23E48, #FF8C42);
+    /* For Opera 11.1 to 12.0 */
+    background: -moz-linear-gradient(right, #A23E48, #FF8C42);
+    /* For Firefox 3.6 to 15 */
     background: linear-gradient(to right, #A23E48, #FF8C42);
     color: light-dark(black, white);
     padding: 15px 0;
@@ -99,6 +106,7 @@ h1 {
 
 .top-header-link:hover {
     text-decoration: underline;
+     text-decoration-color: white;
 }
 
 .top-header-link a {
@@ -108,7 +116,7 @@ h1 {
 
 
 code .black {
-    color: light-dark(white,black);
+    color: light-dark(white, black);
 }
 
 
@@ -130,29 +138,42 @@ code .black {
     text-align: center;
 }
 
-.bouton {
-  display: inline-block;
-  padding: 10px 16px;
-  background-color: light-dark(white, #c5c4c4);
-  color: light-dark(black, white);
-  text-decoration: none;
-  border-radius: 6px;
-  margin: 2px;
-  border:#A23E48 solid 2px;
-  width: fit-content;
+.shortcuts {
+    display: flex;
+    justify-content: center;
 }
 
-.bouton,
-.bouton:visited,
-.bouton:active {
-  text-decoration: none;
-  color: black;
+.shortcuts .logo {
+    height: 100px;
+    width: 100px;
+    margin: 7px;
 }
 
-.bouton:hover {
-  background: linear-gradient(to right, #FF4B5D3D, #FF8C426E);
-  text-decoration: none;
-  color: black;
+.shortcut-button {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 16px;
+    background-color: transparent;
+    color: light-dark(black, white);
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 2px;
+    border: #A23E48 solid 2px;
+    width: 200px;
+    align-items: center;
+}
+
+.shortcut-button,
+.shortcut-button:visited,
+.shortcut-button:active {
+    text-decoration: none;
+    color: light-dark(black, white);
+}
+
+.shortcut-button:hover {
+    background: linear-gradient(to right, #FF4B5D3D, #FF8C426E);
+    text-decoration: none;
+    color: light-dark(black, white);
 }
 
 
@@ -171,11 +192,11 @@ code .black {
     border-color: #2e6da4;
 }
 
-.btn-block:visited{
+.btn-block:visited {
     color: white;
 }
 
-.logo_site{
+.logo_site {
     font-size: 50px;
     padding: 20px;
 }
@@ -193,5 +214,3 @@ code .black {
     border-width: 3px;
     border-color: #337ab7;
 }
-
-

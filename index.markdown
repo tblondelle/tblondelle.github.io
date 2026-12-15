@@ -15,10 +15,19 @@ title: "Home"
     <h3>Shortcuts</h3>
     </div>
 
-<div class="center-message">
-    <a href="/experiments/notepad-online" class="bouton">Notepad online</a>
-    <a href="/experiments/colornames" class="bouton">Color names</a>
-    <a href="{{site.github.url}}/chromo_viz" class="bouton">Chromo Viz</a>
+<div class="shortcuts">
+    <a href="/notepad-online" class="shortcut-button">
+        <img class="logo" src="/images/logo_notepad.svg" >
+        <span>Notepad online</span>
+    </a>
+    <a href="/experiments/colornames" class="shortcut-button">
+        <img class="logo" src="/images/logo_colors.svg">
+        <span>Color names</span>
+    </a>
+    <a href="https://tblondelle.github.io/chromo_viz" class="shortcut-button">
+        <img class="logo" src="/images/logo_chromoviz.svg">
+        <span>Chromo Viz</span>
+    </a>
 </div>
 
 

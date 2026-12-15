@@ -4,7 +4,7 @@ title: "Notepad online"
 ---
 
 
-<a href="/experiments/notepad-online"><img class="thumbnail" src="/images/expe2.png" alt="Screenshot of a text editor." width="200px"></a>
+<a href="/notepad-online"><img class="thumbnail" src="/images/expe2.png" alt="Screenshot of a text editor." width="200px"></a>
 
 <p>Pretending this is actually Notepad++ Online is a bit pretentious for now on. But it could still be useful.</p>
 
@@ -12,4 +12,4 @@ title: "Notepad online"
 
 <p>I have added the "automatically saved" option.</p>
 
-<a href="/experiments/notepad-online" class="btn btn-block">GO WRITE!</a>
+<a href="/notepad-online" class="btn btn-block">GO WRITE!</a>

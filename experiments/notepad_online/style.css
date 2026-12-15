@@ -5,8 +5,7 @@
 body {
     margin: 0;
     font-family: 'Roboto', serif;
-    /* background-color: white; */
-    background-color: light-dark(#efedea, #161616b5);
+    background-color: light-dark(white, #161616b5);
     height: 100vh;
 }
 
@@ -61,10 +60,10 @@ body {
     outline: none;
     border: 0;
     resize: none;
-    background-color: transparent; transparent
+    background-color: transparent;
     /*z-index: 1;*/
     line-height: 20px;
-    color: light-dark(black, white)
+    color: light-dark(black, white);
     caret-color: black; /*red*/
 }
 
