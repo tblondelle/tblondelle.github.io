@@ -142,12 +142,14 @@ code .black {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .shortcuts .logo {
-    height: 100px;
-    width: 100px;
-    margin: 7px;
+    height: 50px;
+    width: 50px;
+    margin: 3px;
+    filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 0.87));
 }
 
 .shortcut-button {
@@ -158,10 +160,11 @@ code .black {
     color: light-dark(black, white);
     text-decoration: none;
     border-radius: 6px;
-    margin: 2px;
+    margin: 8px;
     border: #A23E48 solid 2px;
-    width: 200px;
+    width: 150px;
     align-items: center;
+
 }
 
 .shortcut-button,

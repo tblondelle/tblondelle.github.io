@@ -16,9 +16,9 @@ title: "Home"
     </div>
 
 <div class="shortcuts">
-    <a href="/notepad-online" class="shortcut-button">
+    <a href="/notepad" class="shortcut-button">
         <img class="logo" src="/images/logo_notepad.svg" >
-        <span>Notepad online</span>
+        <span style="justify-items: center">Notepad</span>
     </a>
     <a href="/experiments/colornames" class="shortcut-button">
         <img class="logo" src="/images/logo_colors.svg">
